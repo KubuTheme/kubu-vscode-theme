@@ -22,6 +22,7 @@ Aside from syntax highlighting for all the languages supported in vscode by defa
 - **Rust**: coloring for the tokens defined by the `dustypomerleau.rust-syntax` extension.
 - **C#**: coloring for the tokens defined by the `ms-dotnettools.csharp` extension.
 - **Coq**: color for the Coq proving language based on the `ruoz.coq` extension.
+- **LaTeX**: coloring for the tokens defined by the `mathematic.vscode-latex` extension (the same grammar is used by `James-Yu.latex-workshop`), including sectioning commands, environments, citations/references and math.
 
 <br>
 

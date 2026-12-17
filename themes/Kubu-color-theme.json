@@ -856,6 +856,204 @@
 			}
 		},
 		// =======================================================================================
+		// LATEX (mathematic.vscode-latex / LaTeX Workshop grammar)
+		// =======================================================================================
+		{
+			"name": "LaTeX generic commands (\\foo, \\textbf, \\footnote, ...)",
+			"scope": [
+				"text.tex support.function",
+				"text.tex punctuation.definition.function"
+			],
+			"settings": {
+				"foreground": "#C3E88D",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX preamble & includes (\\documentclass, \\usepackage, \\input)",
+			"scope": [
+				"keyword.control.preamble",
+				"keyword.control.include",
+				"text.tex keyword.control.preamble punctuation.definition.function",
+				"text.tex keyword.control.include punctuation.definition.function"
+			],
+			"settings": {
+				"foreground": "#ff929b",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX section commands",
+			"scope": [
+				"support.function.section",
+				"text.tex support.function.section punctuation.definition.function"
+			],
+			"settings": {
+				"foreground": "#ff929b",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "LaTeX section titles",
+			"scope": [
+				"entity.name.section"
+			],
+			"settings": {
+				"foreground": "#7bcbff",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "LaTeX \\begin / \\end and \\item",
+			"scope": [
+				"support.function.be",
+				"text.tex support.function.be punctuation.definition.function",
+				"keyword.other.item"
+			],
+			"settings": {
+				"foreground": "#FF9FEF",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX environment names and command arguments",
+			"scope": [
+				"text.tex variable.parameter.function"
+			],
+			"settings": {
+				"foreground": "#ffcb6b",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX \\cite, \\ref, \\label commands",
+			"scope": [
+				"keyword.control.cite",
+				"keyword.control.ref",
+				"keyword.control.label",
+				"text.tex punctuation.definition.keyword"
+			],
+			"settings": {
+				"foreground": "#deb2ff",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX citation, reference and label keys",
+			"scope": [
+				"constant.other.reference.citation",
+				"constant.other.reference.label",
+				"variable.parameter.definition.label"
+			],
+			"settings": {
+				"foreground": "#ffb982",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX math content",
+			"scope": [
+				"meta.math.block",
+				"support.class.math.block"
+			],
+			"settings": {
+				"foreground": "#9fece7",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX math delimiters ($, \\[, \\()",
+			"scope": [
+				"meta.math.block punctuation.definition.string.begin",
+				"meta.math.block punctuation.definition.string.end",
+				"punctuation.section.embedded.begin.math",
+				"punctuation.section.embedded.end.math"
+			],
+			"settings": {
+				"foreground": "#9fece7",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "LaTeX math commands (\\alpha, \\frac, \\sum, ...)",
+			"scope": [
+				"constant.character.math",
+				"constant.other.math",
+				"constant.other.general.math",
+				"support.function.sexpr.math",
+				"punctuation.definition.constant.math",
+				"punctuation.definition.function.math"
+			],
+			"settings": {
+				"foreground": "#7bcbff",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX math numbers",
+			"scope": [
+				"constant.numeric.math"
+			],
+			"settings": {
+				"foreground": "#ffdb99",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX math operators, sub/superscripts, alignment",
+			"scope": [
+				"punctuation.math.operator",
+				"keyword.control.equation.align",
+				"keyword.control.equation.newline",
+				"keyword.control.table.cell",
+				"keyword.control.table.newline",
+				"keyword.control.newline"
+			],
+			"settings": {
+				"foreground": "#FF9FEF",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX bold text",
+			"scope": [
+				"markup.bold"
+			],
+			"settings": {
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"name": "LaTeX italic / emph text",
+			"scope": [
+				"markup.italic"
+			],
+			"settings": {
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"name": "LaTeX verbatim / texttt",
+			"scope": [
+				"markup.raw"
+			],
+			"settings": {
+				"foreground": "#ffdb99",
+				"fontStyle": ""
+			}
+		},
+		{
+			"name": "LaTeX URLs",
+			"scope": [
+				"markup.underline.link"
+			],
+			"settings": {
+				"foreground": "#7bcbff",
+				"fontStyle": "underline"
+			}
+		},
+
+		// =======================================================================================
 		// MARKDOWN
 		// =======================================================================================
 		{
